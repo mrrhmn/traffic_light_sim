@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "traffic_light_core",
+    "VERILOG_FILES": [
+        "dir::../src/tl_tick_gen.sv",
+        "dir::../src/tl_debounce.sv",
+        "dir::../src/traffic_light_core.sv"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [0, 0, 200, 200],
+    "PL_TARGET_DENSITY_PCT": 50
+}

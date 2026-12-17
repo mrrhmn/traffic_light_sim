@@ -1,0 +1,4422 @@
+{
+  "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+  "modules": {
+    "traffic_light_core": {
+      "attributes": {
+        "hdlname": "traffic_light_core",
+        "dynports": "00000000000000000000000000000001",
+        "top": "00000000000000000000000000000001",
+        "src": "/work/src/traffic_light_core.sv:21.1-221.10"
+      },
+      "parameter_default_values": {
+        "CLK_HZ": "00000010111110101111000010000000",
+        "DB_CYCLES": "00000000000011110100001001000000",
+        "T_ALLRED": "00000000000000000000000000000001",
+        "T_FLASH": "00000000000000000000000000000011",
+        "T_GREEN": "00000000000000000000000000001010",
+        "T_MIN": "00000000000000000000000000000101",
+        "T_WALK": "00000000000000000000000000000111",
+        "T_YELLOW": "00000000000000000000000000000011"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst_n": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "ped_btn": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "a_red": {
+          "direction": "output",
+          "bits": [ 5 ]
+        },
+        "a_yellow": {
+          "direction": "output",
+          "bits": [ 6 ]
+        },
+        "a_green": {
+          "direction": "output",
+          "bits": [ 7 ]
+        },
+        "b_red": {
+          "direction": "output",
+          "bits": [ 8 ]
+        },
+        "b_yellow": {
+          "direction": "output",
+          "bits": [ 9 ]
+        },
+        "b_green": {
+          "direction": "output",
+          "bits": [ 10 ]
+        },
+        "ped_red": {
+          "direction": "output",
+          "bits": [ 11 ]
+        },
+        "ped_green": {
+          "direction": "output",
+          "bits": [ 12 ]
+        }
+      },
+      "cells": {
+        "$add$/work/src/traffic_light_core.sv:172$17": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:172.26-172.38"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "B": [ "1" ],
+            "Y": [ 17, 18, 19, 20 ]
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:109$2": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:109.21-109.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "B": [ "1", "0", "0", "1" ],
+            "Y": [ 21 ]
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:115$6": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:115.21-115.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "B": [ "0", "1", "0", "0" ],
+            "Y": [ 22 ]
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:122$7": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:122.21-122.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "B": [ "1", "0", "0", "1" ],
+            "Y": [ 23 ]
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:128$11": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:128.21-128.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "B": [ "0", "1", "0", "0" ],
+            "Y": [ 24 ]
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:135$12": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:135.21-135.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:141$13": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:141.21-141.38"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "B": [ "0", "1", "1", "0" ],
+            "Y": [ 26 ]
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:147$14": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:147.21-147.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "B": [ "0", "1", "0", "0" ],
+            "Y": [ 27 ]
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:187$21": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:187.39-187.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28, 29, 30 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 31 ]
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:188$23": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:188.28-188.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 35 ]
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:191$25": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:191.39-191.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 36 ]
+          }
+        },
+        "$flatten\\u_btn.$add$/work/src/tl_debounce.sv:52$35": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000010100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000010100"
+          },
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:52.23-52.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56 ],
+            "B": [ "1" ],
+            "Y": [ 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76 ]
+          }
+        },
+        "$flatten\\u_btn.$and$/work/src/tl_debounce.sv:62$39": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:62.24-62.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 77 ],
+            "B": [ 78 ],
+            "Y": [ 79 ]
+          }
+        },
+        "$flatten\\u_btn.$eq$/work/src/tl_debounce.sv:46$33": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:46.22-46.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80 ],
+            "B": [ 77 ],
+            "Y": [ 81 ]
+          }
+        },
+        "$flatten\\u_btn.$eq$/work/src/tl_debounce.sv:48$34": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000010100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000010100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:48.22-48.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56 ],
+            "B": [ "1", "1", "1", "1", "1", "1", "0", "0", "0", "1", "0", "0", "0", "0", "1", "0", "1", "1", "1", "1" ],
+            "Y": [ 82 ]
+          }
+        },
+        "$flatten\\u_btn.$not$/work/src/tl_debounce.sv:62$38": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:62.33-62.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 83 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$flatten\\u_btn.$procdff$334": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/work/src/tl_debounce.sv:57.5-60.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 77 ],
+            "Q": [ 83 ]
+          }
+        },
+        "$flatten\\u_btn.$procdff$339": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/work/src/tl_debounce.sv:42.5-54.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 84 ],
+            "Q": [ 77 ]
+          }
+        },
+        "$flatten\\u_btn.$procdff$344": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00000000000000000000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000010100"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/work/src/tl_debounce.sv:42.5-54.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104 ],
+            "Q": [ 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56 ]
+          }
+        },
+        "$flatten\\u_btn.$procdff$349": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/work/src/tl_debounce.sv:30.5-38.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 4 ],
+            "Q": [ 105 ]
+          }
+        },
+        "$flatten\\u_btn.$procdff$354": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/work/src/tl_debounce.sv:30.5-38.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 105 ],
+            "Q": [ 80 ]
+          }
+        },
+        "$flatten\\u_btn.$procmux$296": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000010100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/tl_debounce.sv:48.22-48.33|/work/src/tl_debounce.sv:48.18-53.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 82 ],
+            "Y": [ 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125 ]
+          }
+        },
+        "$flatten\\u_btn.$procmux$299": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000010100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/tl_debounce.sv:46.22-46.37|/work/src/tl_debounce.sv:46.18-53.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 81 ],
+            "Y": [ 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104 ]
+          }
+        },
+        "$flatten\\u_btn.$procmux$302": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/tl_debounce.sv:48.22-48.33|/work/src/tl_debounce.sv:48.18-53.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 77 ],
+            "B": [ 80 ],
+            "S": [ 82 ],
+            "Y": [ 126 ]
+          }
+        },
+        "$flatten\\u_btn.$procmux$305": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/tl_debounce.sv:46.22-46.37|/work/src/tl_debounce.sv:46.18-53.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 126 ],
+            "B": [ 77 ],
+            "S": [ 81 ],
+            "Y": [ 84 ]
+          }
+        },
+        "$flatten\\u_tick.$add$/work/src/tl_tick_gen.sv:25$43": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000011010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000011010"
+          },
+          "attributes": {
+            "src": "/work/src/tl_tick_gen.sv:25.38-25.48"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152 ],
+            "B": [ "1" ],
+            "Y": [ 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178 ]
+          }
+        },
+        "$flatten\\u_tick.$eq$/work/src/tl_tick_gen.sv:24$42": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000011010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000011010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/tl_tick_gen.sv:24.18-24.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152 ],
+            "B": [ "1", "1", "1", "1", "1", "1", "1", "0", "0", "0", "0", "0", "1", "1", "1", "1", "0", "1", "0", "1", "1", "1", "1", "1", "0", "1" ],
+            "Y": [ 179 ]
+          }
+        },
+        "$flatten\\u_tick.$eq$/work/src/tl_tick_gen.sv:28$44": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000011010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000011010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/tl_tick_gen.sv:28.20-28.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152 ],
+            "B": [ "1", "1", "1", "1", "1", "1", "1", "0", "0", "0", "0", "0", "1", "1", "1", "1", "0", "1", "0", "1", "1", "1", "1", "1", "0", "1" ],
+            "Y": [ 180 ]
+          }
+        },
+        "$flatten\\u_tick.$procdff$359": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00000000000000000000000000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000011010"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/work/src/tl_tick_gen.sv:22.5-26.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206 ],
+            "Q": [ 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152 ]
+          }
+        },
+        "$flatten\\u_tick.$procmux$308": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000011010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/tl_tick_gen.sv:24.18-24.29|/work/src/tl_tick_gen.sv:24.14-25.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 179 ],
+            "Y": [ 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206 ]
+          }
+        },
+        "$ge$/work/src/traffic_light_core.sv:109$3": {
+          "hide_name": 1,
+          "type": "$ge",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:109.55-109.71"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "B": [ "0", "0", "1", "0" ],
+            "Y": [ 207 ]
+          }
+        },
+        "$ge$/work/src/traffic_light_core.sv:122$8": {
+          "hide_name": 1,
+          "type": "$ge",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:122.55-122.71"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "B": [ "0", "0", "1", "0" ],
+            "Y": [ 208 ]
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:109$4": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:109.44-109.71"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 209 ],
+            "B": [ 207 ],
+            "Y": [ 210 ]
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:122$9": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:122.44-122.71"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 209 ],
+            "B": [ 208 ],
+            "Y": [ 211 ]
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:187$20": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:187.17-187.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 180 ],
+            "B": [ 212 ],
+            "Y": [ 213 ]
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:187$22": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:187.17-187.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 213 ],
+            "B": [ 31 ],
+            "Y": [ 214 ]
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:191$24": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:191.17-191.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 180 ],
+            "B": [ 212 ],
+            "Y": [ 215 ]
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:191$26": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:191.17-191.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 215 ],
+            "B": [ 36 ],
+            "Y": [ 216 ]
+          }
+        },
+        "$logic_or$/work/src/traffic_light_core.sv:109$5": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:109.21-109.72"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 210 ],
+            "Y": [ 217 ]
+          }
+        },
+        "$logic_or$/work/src/traffic_light_core.sv:122$10": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:122.21-122.72"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 23 ],
+            "B": [ 211 ],
+            "Y": [ 218 ]
+          }
+        },
+        "$not$/work/src/traffic_light_core.sv:202$27": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:202.23-202.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13 ],
+            "Y": [ 219 ]
+          }
+        },
+        "$procdff$314": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:180.5-196.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 220 ],
+            "Q": [ 209 ]
+          }
+        },
+        "$procdff$319": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:180.5-196.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 221 ],
+            "Q": [ 222 ]
+          }
+        },
+        "$procdff$324": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:163.5-175.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 223, 224, 225 ],
+            "Q": [ 32, 33, 34 ]
+          }
+        },
+        "$procdff$329": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:163.5-175.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 226, 227, 228, 229 ],
+            "Q": [ 13, 14, 15, 16 ]
+          }
+        },
+        "$procmux$101": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:193.22-193.31|/work/src/traffic_light_core.sv:193.18-194.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 209 ],
+            "B": [ "1" ],
+            "S": [ 79 ],
+            "Y": [ 230 ]
+          }
+        },
+        "$procmux$104": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:191.17-191.59|/work/src/traffic_light_core.sv:191.13-194.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 230 ],
+            "B": [ "0" ],
+            "S": [ 216 ],
+            "Y": [ 220 ]
+          }
+        },
+        "$procmux$107": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:168.17-168.27|/work/src/traffic_light_core.sv:168.13-173.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17, 18, 19, 20 ],
+            "B": [ "0", "0", "0", "0" ],
+            "S": [ 212 ],
+            "Y": [ 231, 232, 233, 234 ]
+          }
+        },
+        "$procmux$109": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:167.22-167.26|/work/src/traffic_light_core.sv:167.18-174.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 14, 15, 16 ],
+            "B": [ 231, 232, 233, 234 ],
+            "S": [ 180 ],
+            "Y": [ 226, 227, 228, 229 ]
+          }
+        },
+        "$procmux$112": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:168.17-168.27|/work/src/traffic_light_core.sv:168.13-173.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ 28, 29, 30 ],
+            "S": [ 212 ],
+            "Y": [ 235, 236, 237 ]
+          }
+        },
+        "$procmux$114": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:167.22-167.26|/work/src/traffic_light_core.sv:167.18-174.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ 235, 236, 237 ],
+            "S": [ 180 ],
+            "Y": [ 223, 224, 225 ]
+          }
+        },
+        "$procmux$119": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:149.25-149.31|/work/src/traffic_light_core.sv:149.21-150.56"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0", "0" ],
+            "B": [ "0", "1", "0" ],
+            "S": [ 222 ],
+            "Y": [ 238, 239, 240 ]
+          }
+        },
+        "$procmux$121": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:147.21-147.39|/work/src/traffic_light_core.sv:147.17-151.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 238, 239, 240 ],
+            "S": [ 27 ],
+            "Y": [ 241, 242, 243 ]
+          }
+        },
+        "$procmux$123": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:144.20-144.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 241, 242, 243 ],
+            "S": [ 244 ],
+            "Y": [ 245, 246, 247 ]
+          }
+        },
+        "$procmux$124_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:144.20-144.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 244 ]
+          }
+        },
+        "$procmux$127": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:147.21-147.39|/work/src/traffic_light_core.sv:147.17-151.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ 245, 246, 247 ],
+            "S": [ 27 ],
+            "Y": [ 248, 249, 250 ]
+          }
+        },
+        "$procmux$129": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:144.20-144.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 248, 249, 250 ],
+            "S": [ 251 ],
+            "Y": [ 252, 253, 254 ]
+          }
+        },
+        "$procmux$130_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:144.20-144.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 251 ]
+          }
+        },
+        "$procmux$133": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:147.21-147.39|/work/src/traffic_light_core.sv:147.17-151.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 27 ],
+            "Y": [ 255 ]
+          }
+        },
+        "$procmux$135": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:144.20-144.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 255 ],
+            "S": [ 256 ],
+            "Y": [ 257 ]
+          }
+        },
+        "$procmux$136_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:144.20-144.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 256 ]
+          }
+        },
+        "$procmux$140": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:141.21-141.38|/work/src/traffic_light_core.sv:141.17-144.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "1" ],
+            "S": [ 26 ],
+            "Y": [ 258, 259, 260 ]
+          }
+        },
+        "$procmux$142": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:138.20-138.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 258, 259, 260 ],
+            "S": [ 261 ],
+            "Y": [ 262, 263, 264 ]
+          }
+        },
+        "$procmux$143_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:138.20-138.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 261 ]
+          }
+        },
+        "$procmux$147": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:141.21-141.38|/work/src/traffic_light_core.sv:141.17-144.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 26 ],
+            "Y": [ 265 ]
+          }
+        },
+        "$procmux$149": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:138.20-138.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 265 ],
+            "S": [ 266 ],
+            "Y": [ 267 ]
+          }
+        },
+        "$procmux$150_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:138.20-138.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 266 ]
+          }
+        },
+        "$procmux$155": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:135.21-135.40|/work/src/traffic_light_core.sv:135.17-138.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "1" ],
+            "S": [ 25 ],
+            "Y": [ 268, 269, 270 ]
+          }
+        },
+        "$procmux$157": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:132.20-132.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 268, 269, 270 ],
+            "S": [ 271 ],
+            "Y": [ 272, 273, 274 ]
+          }
+        },
+        "$procmux$158_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:132.20-132.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 271 ]
+          }
+        },
+        "$procmux$163": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:135.21-135.40|/work/src/traffic_light_core.sv:135.17-138.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 25 ],
+            "Y": [ 275 ]
+          }
+        },
+        "$procmux$165": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:132.20-132.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 275 ],
+            "S": [ 276 ],
+            "Y": [ 277 ]
+          }
+        },
+        "$procmux$166_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:132.20-132.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 276 ]
+          }
+        },
+        "$procmux$173": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:130.25-130.32|/work/src/traffic_light_core.sv:130.21-131.57"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0", "0" ],
+            "B": [ "0", "0", "1" ],
+            "S": [ 209 ],
+            "Y": [ 278, 279, 280 ]
+          }
+        },
+        "$procmux$175": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:128.21-128.40|/work/src/traffic_light_core.sv:128.17-132.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 278, 279, 280 ],
+            "S": [ 24 ],
+            "Y": [ 281, 282, 283 ]
+          }
+        },
+        "$procmux$177": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:125.20-125.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 281, 282, 283 ],
+            "S": [ 284 ],
+            "Y": [ 285, 286, 287 ]
+          }
+        },
+        "$procmux$178_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:125.20-125.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 284 ]
+          }
+        },
+        "$procmux$184": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:128.21-128.40|/work/src/traffic_light_core.sv:128.17-132.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ 285, 286, 287 ],
+            "S": [ 24 ],
+            "Y": [ 288, 289, 290 ]
+          }
+        },
+        "$procmux$186": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:125.20-125.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 288, 289, 290 ],
+            "S": [ 291 ],
+            "Y": [ 292, 293, 294 ]
+          }
+        },
+        "$procmux$187_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:125.20-125.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 291 ]
+          }
+        },
+        "$procmux$193": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:128.21-128.40|/work/src/traffic_light_core.sv:128.17-132.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 24 ],
+            "Y": [ 295 ]
+          }
+        },
+        "$procmux$195": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:125.20-125.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 295 ],
+            "S": [ 296 ],
+            "Y": [ 297 ]
+          }
+        },
+        "$procmux$196_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:125.20-125.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 296 ]
+          }
+        },
+        "$procmux$203": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:122.21-122.72|/work/src/traffic_light_core.sv:122.17-125.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "1", "0" ],
+            "S": [ 218 ],
+            "Y": [ 298, 299, 300 ]
+          }
+        },
+        "$procmux$205": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:119.20-119.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 298, 299, 300 ],
+            "S": [ 301 ],
+            "Y": [ 302, 303, 304 ]
+          }
+        },
+        "$procmux$206_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:119.20-119.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 301 ]
+          }
+        },
+        "$procmux$213": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:122.21-122.72|/work/src/traffic_light_core.sv:122.17-125.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 218 ],
+            "Y": [ 305 ]
+          }
+        },
+        "$procmux$215": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:119.20-119.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 305 ],
+            "S": [ 306 ],
+            "Y": [ 307 ]
+          }
+        },
+        "$procmux$216_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:119.20-119.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 306 ]
+          }
+        },
+        "$procmux$225": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:117.25-117.32|/work/src/traffic_light_core.sv:117.21-118.57"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "1", "0" ],
+            "B": [ "0", "0", "1" ],
+            "S": [ 209 ],
+            "Y": [ 308, 309, 310 ]
+          }
+        },
+        "$procmux$227": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:115.21-115.40|/work/src/traffic_light_core.sv:115.17-119.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 308, 309, 310 ],
+            "S": [ 22 ],
+            "Y": [ 311, 312, 313 ]
+          }
+        },
+        "$procmux$229": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:112.20-112.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 311, 312, 313 ],
+            "S": [ 314 ],
+            "Y": [ 315, 316, 317 ]
+          }
+        },
+        "$procmux$230_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:112.20-112.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 314 ]
+          }
+        },
+        "$procmux$238": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:115.21-115.40|/work/src/traffic_light_core.sv:115.17-119.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ 315, 316, 317 ],
+            "S": [ 22 ],
+            "Y": [ 318, 319, 320 ]
+          }
+        },
+        "$procmux$240": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:112.20-112.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 318, 319, 320 ],
+            "S": [ 321 ],
+            "Y": [ 322, 323, 324 ]
+          }
+        },
+        "$procmux$241_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:112.20-112.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 321 ]
+          }
+        },
+        "$procmux$249": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:115.21-115.40|/work/src/traffic_light_core.sv:115.17-119.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 22 ],
+            "Y": [ 325 ]
+          }
+        },
+        "$procmux$251": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:112.20-112.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 325 ],
+            "S": [ 326 ],
+            "Y": [ 327 ]
+          }
+        },
+        "$procmux$252_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:112.20-112.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 326 ]
+          }
+        },
+        "$procmux$261": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:109.21-109.72|/work/src/traffic_light_core.sv:109.17-112.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "0" ],
+            "S": [ 217 ],
+            "Y": [ 328, 329, 330 ]
+          }
+        },
+        "$procmux$263": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:107.21-107.21|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 328, 329, 330 ],
+            "S": [ 331 ],
+            "Y": [ 332, 333, 334 ]
+          }
+        },
+        "$procmux$264_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:107.21-107.21|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "Y": [ 331 ]
+          }
+        },
+        "$procmux$273": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:109.21-109.72|/work/src/traffic_light_core.sv:109.17-112.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 217 ],
+            "Y": [ 335 ]
+          }
+        },
+        "$procmux$275": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:107.21-107.21|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 335 ],
+            "S": [ 336 ],
+            "Y": [ 337 ]
+          }
+        },
+        "$procmux$276_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:107.21-107.21|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "Y": [ 336 ]
+          }
+        },
+        "$procmux$278": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000111",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:144.20-144.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ 257, 267, 277, 297, 307, 327, 337 ],
+            "S": [ 338, 339, 340, 341, 342, 343, 344 ],
+            "Y": [ 212 ]
+          }
+        },
+        "$procmux$279_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:144.20-144.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 338 ]
+          }
+        },
+        "$procmux$280_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:138.20-138.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 339 ]
+          }
+        },
+        "$procmux$281_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:132.20-132.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 340 ]
+          }
+        },
+        "$procmux$282_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:125.20-125.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 341 ]
+          }
+        },
+        "$procmux$283_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:119.20-119.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 342 ]
+          }
+        },
+        "$procmux$284_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:112.20-112.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 343 ]
+          }
+        },
+        "$procmux$285_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:107.21-107.21|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "Y": [ 344 ]
+          }
+        },
+        "$procmux$287": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000111",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:144.20-144.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0", "0" ],
+            "B": [ 252, 253, 254, 262, 263, 264, 272, 273, 274, 292, 293, 294, 302, 303, 304, 322, 323, 324, 332, 333, 334 ],
+            "S": [ 345, 346, 347, 348, 349, 350, 351 ],
+            "Y": [ 28, 29, 30 ]
+          }
+        },
+        "$procmux$288_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:144.20-144.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 345 ]
+          }
+        },
+        "$procmux$289_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:138.20-138.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 346 ]
+          }
+        },
+        "$procmux$290_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:132.20-132.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 347 ]
+          }
+        },
+        "$procmux$291_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:125.20-125.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 348 ]
+          }
+        },
+        "$procmux$292_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:119.20-119.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 349 ]
+          }
+        },
+        "$procmux$293_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:112.20-112.20|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 350 ]
+          }
+        },
+        "$procmux$294_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:107.21-107.21|/work/src/traffic_light_core.sv:107.9-157.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "Y": [ 351 ]
+          }
+        },
+        "$procmux$46": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000010",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:215.87-215.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ "0", "0" ],
+            "S": [ 352, 353 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$procmux$47_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:215.87-215.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 352 ]
+          }
+        },
+        "$procmux$48_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:214.87-214.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 353 ]
+          }
+        },
+        "$procmux$53": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000010",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:212.87-212.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ "0", "0" ],
+            "S": [ 354, 355 ],
+            "Y": [ 8 ]
+          }
+        },
+        "$procmux$54_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:212.87-212.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 354 ]
+          }
+        },
+        "$procmux$55_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:211.87-211.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 355 ]
+          }
+        },
+        "$procmux$63": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:209.21-209.21|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 356 ],
+            "Y": [ 7 ]
+          }
+        },
+        "$procmux$64_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:209.21-209.21|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "Y": [ 356 ]
+          }
+        },
+        "$procmux$66": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000010",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:215.87-215.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 219, "1" ],
+            "S": [ 357, 358 ],
+            "Y": [ 12 ]
+          }
+        },
+        "$procmux$67_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:215.87-215.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 357 ]
+          }
+        },
+        "$procmux$68_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:214.87-214.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 358 ]
+          }
+        },
+        "$procmux$74": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:211.87-211.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 359 ],
+            "Y": [ 10 ]
+          }
+        },
+        "$procmux$75_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:211.87-211.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 359 ]
+          }
+        },
+        "$procmux$80": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:212.87-212.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 360 ],
+            "Y": [ 9 ]
+          }
+        },
+        "$procmux$81_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:212.87-212.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 360 ]
+          }
+        },
+        "$procmux$88": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:210.87-210.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 361 ],
+            "Y": [ 6 ]
+          }
+        },
+        "$procmux$89_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:210.87-210.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 361 ]
+          }
+        },
+        "$procmux$96": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000010",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:210.87-210.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ "0", "0" ],
+            "S": [ 362, 363 ],
+            "Y": [ 5 ]
+          }
+        },
+        "$procmux$97_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:210.87-210.87|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 362 ]
+          }
+        },
+        "$procmux$98_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/work/src/traffic_light_core.sv:209.21-209.21|/work/src/traffic_light_core.sv:209.9-218.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 33, 34 ],
+            "Y": [ 363 ]
+          }
+        },
+        "$procmux$99": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:187.17-187.62|/work/src/traffic_light_core.sv:187.13-188.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 222 ],
+            "B": [ 35 ],
+            "S": [ 214 ],
+            "Y": [ 221 ]
+          }
+        }
+      },
+      "netnames": {
+        "$0\\next_b[0:0]": {
+          "hide_name": 1,
+          "bits": [ 221 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:180.5-196.8"
+          }
+        },
+        "$0\\ped_req[0:0]": {
+          "hide_name": 1,
+          "bits": [ 220 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:180.5-196.8"
+          }
+        },
+        "$0\\state[2:0]": {
+          "hide_name": 1,
+          "bits": [ 223, 224, 225 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:163.5-175.8"
+          }
+        },
+        "$0\\timer[3:0]": {
+          "hide_name": 1,
+          "bits": [ 226, 227, 228, 229 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:163.5-175.8"
+          }
+        },
+        "$10\\state_next[2:0]": {
+          "hide_name": 1,
+          "bits": [ 252, 253, 254 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$11\\state_next[2:0]": {
+          "hide_name": 1,
+          "bits": [ 245, 246, 247 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$2\\phase_done[0:0]": {
+          "hide_name": 1,
+          "bits": [ 337 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$2\\state_next[2:0]": {
+          "hide_name": 1,
+          "bits": [ 332, 333, 334 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$3\\phase_done[0:0]": {
+          "hide_name": 1,
+          "bits": [ 327 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$3\\state_next[2:0]": {
+          "hide_name": 1,
+          "bits": [ 322, 323, 324 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$4\\phase_done[0:0]": {
+          "hide_name": 1,
+          "bits": [ 307 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$4\\state_next[2:0]": {
+          "hide_name": 1,
+          "bits": [ 315, 316, 317 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$5\\phase_done[0:0]": {
+          "hide_name": 1,
+          "bits": [ 297 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$5\\state_next[2:0]": {
+          "hide_name": 1,
+          "bits": [ 302, 303, 304 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$6\\phase_done[0:0]": {
+          "hide_name": 1,
+          "bits": [ 277 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$6\\state_next[2:0]": {
+          "hide_name": 1,
+          "bits": [ 292, 293, 294 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$7\\phase_done[0:0]": {
+          "hide_name": 1,
+          "bits": [ 267 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$7\\state_next[2:0]": {
+          "hide_name": 1,
+          "bits": [ 285, 286, 287 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$8\\phase_done[0:0]": {
+          "hide_name": 1,
+          "bits": [ 257 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$8\\state_next[2:0]": {
+          "hide_name": 1,
+          "bits": [ 272, 273, 274 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$9\\state_next[2:0]": {
+          "hide_name": 1,
+          "bits": [ 262, 263, 264 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:103.16-103.16"
+          }
+        },
+        "$add$/work/src/traffic_light_core.sv:172$17_Y": {
+          "hide_name": 1,
+          "bits": [ 17, 18, 19, 20 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:172.26-172.38"
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:109$2_Y": {
+          "hide_name": 1,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:109.21-109.39"
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:115$6_Y": {
+          "hide_name": 1,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:115.21-115.40"
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:122$7_Y": {
+          "hide_name": 1,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:122.21-122.39"
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:128$11_Y": {
+          "hide_name": 1,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:128.21-128.40"
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:135$12_Y": {
+          "hide_name": 1,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:135.21-135.40"
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:141$13_Y": {
+          "hide_name": 1,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:141.21-141.38"
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:147$14_Y": {
+          "hide_name": 1,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:147.21-147.39"
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:187$21_Y": {
+          "hide_name": 1,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:187.39-187.62"
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:188$23_Y": {
+          "hide_name": 1,
+          "bits": [ 35 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:188.28-188.47"
+          }
+        },
+        "$eq$/work/src/traffic_light_core.sv:191$25_Y": {
+          "hide_name": 1,
+          "bits": [ 36 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:191.39-191.59"
+          }
+        },
+        "$flatten\\u_btn.$0\\cnt[19:0]": {
+          "hide_name": 1,
+          "bits": [ 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104 ],
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:42.5-54.8"
+          }
+        },
+        "$flatten\\u_btn.$0\\stable[0:0]": {
+          "hide_name": 1,
+          "bits": [ 84 ],
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:42.5-54.8"
+          }
+        },
+        "$flatten\\u_btn.$add$/work/src/tl_debounce.sv:52$35_Y": {
+          "hide_name": 1,
+          "bits": [ 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76 ],
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:52.23-52.33"
+          }
+        },
+        "$flatten\\u_btn.$eq$/work/src/tl_debounce.sv:46$33_Y": {
+          "hide_name": 1,
+          "bits": [ 81 ],
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:46.22-46.37"
+          }
+        },
+        "$flatten\\u_btn.$eq$/work/src/tl_debounce.sv:48$34_Y": {
+          "hide_name": 1,
+          "bits": [ 82 ],
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:48.22-48.33"
+          }
+        },
+        "$flatten\\u_btn.$not$/work/src/tl_debounce.sv:62$38_Y": {
+          "hide_name": 1,
+          "bits": [ 78 ],
+          "attributes": {
+            "src": "/work/src/tl_debounce.sv:62.33-62.42"
+          }
+        },
+        "$flatten\\u_btn.$procmux$296_Y": {
+          "hide_name": 1,
+          "bits": [ 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\u_btn.$procmux$302_Y": {
+          "hide_name": 1,
+          "bits": [ 126 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\u_tick.$0\\cnt[25:0]": {
+          "hide_name": 1,
+          "bits": [ 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206 ],
+          "attributes": {
+            "src": "/work/src/tl_tick_gen.sv:22.5-26.8"
+          }
+        },
+        "$flatten\\u_tick.$add$/work/src/tl_tick_gen.sv:25$43_Y": {
+          "hide_name": 1,
+          "bits": [ 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178 ],
+          "attributes": {
+            "src": "/work/src/tl_tick_gen.sv:25.38-25.48"
+          }
+        },
+        "$flatten\\u_tick.$eq$/work/src/tl_tick_gen.sv:24$42_Y": {
+          "hide_name": 1,
+          "bits": [ 179 ],
+          "attributes": {
+            "src": "/work/src/tl_tick_gen.sv:24.18-24.29"
+          }
+        },
+        "$ge$/work/src/traffic_light_core.sv:109$3_Y": {
+          "hide_name": 1,
+          "bits": [ 207 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:109.55-109.71"
+          }
+        },
+        "$ge$/work/src/traffic_light_core.sv:122$8_Y": {
+          "hide_name": 1,
+          "bits": [ 208 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:122.55-122.71"
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:109$4_Y": {
+          "hide_name": 1,
+          "bits": [ 210 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:109.44-109.71"
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:122$9_Y": {
+          "hide_name": 1,
+          "bits": [ 211 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:122.44-122.71"
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:187$20_Y": {
+          "hide_name": 1,
+          "bits": [ 213 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:187.17-187.35"
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:187$22_Y": {
+          "hide_name": 1,
+          "bits": [ 214 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:187.17-187.62"
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:191$24_Y": {
+          "hide_name": 1,
+          "bits": [ 215 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:191.17-191.35"
+          }
+        },
+        "$logic_and$/work/src/traffic_light_core.sv:191$26_Y": {
+          "hide_name": 1,
+          "bits": [ 216 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:191.17-191.59"
+          }
+        },
+        "$logic_or$/work/src/traffic_light_core.sv:109$5_Y": {
+          "hide_name": 1,
+          "bits": [ 217 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:109.21-109.72"
+          }
+        },
+        "$logic_or$/work/src/traffic_light_core.sv:122$10_Y": {
+          "hide_name": 1,
+          "bits": [ 218 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:122.21-122.72"
+          }
+        },
+        "$procmux$101_Y": {
+          "hide_name": 1,
+          "bits": [ 230 ],
+          "attributes": {
+          }
+        },
+        "$procmux$107_Y": {
+          "hide_name": 1,
+          "bits": [ 231, 232, 233, 234 ],
+          "attributes": {
+          }
+        },
+        "$procmux$112_Y": {
+          "hide_name": 1,
+          "bits": [ 235, 236, 237 ],
+          "attributes": {
+          }
+        },
+        "$procmux$119_Y": {
+          "hide_name": 1,
+          "bits": [ 238, 239, 240 ],
+          "attributes": {
+          }
+        },
+        "$procmux$121_Y": {
+          "hide_name": 1,
+          "bits": [ 241, 242, 243 ],
+          "attributes": {
+          }
+        },
+        "$procmux$124_CMP": {
+          "hide_name": 1,
+          "bits": [ 244 ],
+          "attributes": {
+          }
+        },
+        "$procmux$127_Y": {
+          "hide_name": 1,
+          "bits": [ 248, 249, 250 ],
+          "attributes": {
+          }
+        },
+        "$procmux$130_CMP": {
+          "hide_name": 1,
+          "bits": [ 251 ],
+          "attributes": {
+          }
+        },
+        "$procmux$133_Y": {
+          "hide_name": 1,
+          "bits": [ 255 ],
+          "attributes": {
+          }
+        },
+        "$procmux$136_CMP": {
+          "hide_name": 1,
+          "bits": [ 256 ],
+          "attributes": {
+          }
+        },
+        "$procmux$140_Y": {
+          "hide_name": 1,
+          "bits": [ 258, 259, 260 ],
+          "attributes": {
+          }
+        },
+        "$procmux$143_CMP": {
+          "hide_name": 1,
+          "bits": [ 261 ],
+          "attributes": {
+          }
+        },
+        "$procmux$147_Y": {
+          "hide_name": 1,
+          "bits": [ 265 ],
+          "attributes": {
+          }
+        },
+        "$procmux$150_CMP": {
+          "hide_name": 1,
+          "bits": [ 266 ],
+          "attributes": {
+          }
+        },
+        "$procmux$155_Y": {
+          "hide_name": 1,
+          "bits": [ 268, 269, 270 ],
+          "attributes": {
+          }
+        },
+        "$procmux$158_CMP": {
+          "hide_name": 1,
+          "bits": [ 271 ],
+          "attributes": {
+          }
+        },
+        "$procmux$163_Y": {
+          "hide_name": 1,
+          "bits": [ 275 ],
+          "attributes": {
+          }
+        },
+        "$procmux$166_CMP": {
+          "hide_name": 1,
+          "bits": [ 276 ],
+          "attributes": {
+          }
+        },
+        "$procmux$173_Y": {
+          "hide_name": 1,
+          "bits": [ 278, 279, 280 ],
+          "attributes": {
+          }
+        },
+        "$procmux$175_Y": {
+          "hide_name": 1,
+          "bits": [ 281, 282, 283 ],
+          "attributes": {
+          }
+        },
+        "$procmux$178_CMP": {
+          "hide_name": 1,
+          "bits": [ 284 ],
+          "attributes": {
+          }
+        },
+        "$procmux$184_Y": {
+          "hide_name": 1,
+          "bits": [ 288, 289, 290 ],
+          "attributes": {
+          }
+        },
+        "$procmux$187_CMP": {
+          "hide_name": 1,
+          "bits": [ 291 ],
+          "attributes": {
+          }
+        },
+        "$procmux$193_Y": {
+          "hide_name": 1,
+          "bits": [ 295 ],
+          "attributes": {
+          }
+        },
+        "$procmux$196_CMP": {
+          "hide_name": 1,
+          "bits": [ 296 ],
+          "attributes": {
+          }
+        },
+        "$procmux$203_Y": {
+          "hide_name": 1,
+          "bits": [ 298, 299, 300 ],
+          "attributes": {
+          }
+        },
+        "$procmux$206_CMP": {
+          "hide_name": 1,
+          "bits": [ 301 ],
+          "attributes": {
+          }
+        },
+        "$procmux$213_Y": {
+          "hide_name": 1,
+          "bits": [ 305 ],
+          "attributes": {
+          }
+        },
+        "$procmux$216_CMP": {
+          "hide_name": 1,
+          "bits": [ 306 ],
+          "attributes": {
+          }
+        },
+        "$procmux$225_Y": {
+          "hide_name": 1,
+          "bits": [ 308, 309, 310 ],
+          "attributes": {
+          }
+        },
+        "$procmux$227_Y": {
+          "hide_name": 1,
+          "bits": [ 311, 312, 313 ],
+          "attributes": {
+          }
+        },
+        "$procmux$230_CMP": {
+          "hide_name": 1,
+          "bits": [ 314 ],
+          "attributes": {
+          }
+        },
+        "$procmux$238_Y": {
+          "hide_name": 1,
+          "bits": [ 318, 319, 320 ],
+          "attributes": {
+          }
+        },
+        "$procmux$241_CMP": {
+          "hide_name": 1,
+          "bits": [ 321 ],
+          "attributes": {
+          }
+        },
+        "$procmux$249_Y": {
+          "hide_name": 1,
+          "bits": [ 325 ],
+          "attributes": {
+          }
+        },
+        "$procmux$252_CMP": {
+          "hide_name": 1,
+          "bits": [ 326 ],
+          "attributes": {
+          }
+        },
+        "$procmux$261_Y": {
+          "hide_name": 1,
+          "bits": [ 328, 329, 330 ],
+          "attributes": {
+          }
+        },
+        "$procmux$264_CMP": {
+          "hide_name": 1,
+          "bits": [ 331 ],
+          "attributes": {
+          }
+        },
+        "$procmux$273_Y": {
+          "hide_name": 1,
+          "bits": [ 335 ],
+          "attributes": {
+          }
+        },
+        "$procmux$276_CMP": {
+          "hide_name": 1,
+          "bits": [ 336 ],
+          "attributes": {
+          }
+        },
+        "$procmux$279_CMP": {
+          "hide_name": 1,
+          "bits": [ 338 ],
+          "attributes": {
+          }
+        },
+        "$procmux$280_CMP": {
+          "hide_name": 1,
+          "bits": [ 339 ],
+          "attributes": {
+          }
+        },
+        "$procmux$281_CMP": {
+          "hide_name": 1,
+          "bits": [ 340 ],
+          "attributes": {
+          }
+        },
+        "$procmux$282_CMP": {
+          "hide_name": 1,
+          "bits": [ 341 ],
+          "attributes": {
+          }
+        },
+        "$procmux$283_CMP": {
+          "hide_name": 1,
+          "bits": [ 342 ],
+          "attributes": {
+          }
+        },
+        "$procmux$284_CMP": {
+          "hide_name": 1,
+          "bits": [ 343 ],
+          "attributes": {
+          }
+        },
+        "$procmux$285_CMP": {
+          "hide_name": 1,
+          "bits": [ 344 ],
+          "attributes": {
+          }
+        },
+        "$procmux$288_CMP": {
+          "hide_name": 1,
+          "bits": [ 345 ],
+          "attributes": {
+          }
+        },
+        "$procmux$289_CMP": {
+          "hide_name": 1,
+          "bits": [ 346 ],
+          "attributes": {
+          }
+        },
+        "$procmux$290_CMP": {
+          "hide_name": 1,
+          "bits": [ 347 ],
+          "attributes": {
+          }
+        },
+        "$procmux$291_CMP": {
+          "hide_name": 1,
+          "bits": [ 348 ],
+          "attributes": {
+          }
+        },
+        "$procmux$292_CMP": {
+          "hide_name": 1,
+          "bits": [ 349 ],
+          "attributes": {
+          }
+        },
+        "$procmux$293_CMP": {
+          "hide_name": 1,
+          "bits": [ 350 ],
+          "attributes": {
+          }
+        },
+        "$procmux$294_CMP": {
+          "hide_name": 1,
+          "bits": [ 351 ],
+          "attributes": {
+          }
+        },
+        "$procmux$47_CMP": {
+          "hide_name": 1,
+          "bits": [ 352 ],
+          "attributes": {
+          }
+        },
+        "$procmux$48_CMP": {
+          "hide_name": 1,
+          "bits": [ 353 ],
+          "attributes": {
+          }
+        },
+        "$procmux$54_CMP": {
+          "hide_name": 1,
+          "bits": [ 354 ],
+          "attributes": {
+          }
+        },
+        "$procmux$55_CMP": {
+          "hide_name": 1,
+          "bits": [ 355 ],
+          "attributes": {
+          }
+        },
+        "$procmux$64_CMP": {
+          "hide_name": 1,
+          "bits": [ 356 ],
+          "attributes": {
+          }
+        },
+        "$procmux$67_CMP": {
+          "hide_name": 1,
+          "bits": [ 357 ],
+          "attributes": {
+          }
+        },
+        "$procmux$68_CMP": {
+          "hide_name": 1,
+          "bits": [ 358 ],
+          "attributes": {
+          }
+        },
+        "$procmux$75_CMP": {
+          "hide_name": 1,
+          "bits": [ 359 ],
+          "attributes": {
+          }
+        },
+        "$procmux$81_CMP": {
+          "hide_name": 1,
+          "bits": [ 360 ],
+          "attributes": {
+          }
+        },
+        "$procmux$89_CMP": {
+          "hide_name": 1,
+          "bits": [ 361 ],
+          "attributes": {
+          }
+        },
+        "$procmux$97_CMP": {
+          "hide_name": 1,
+          "bits": [ 362 ],
+          "attributes": {
+          }
+        },
+        "$procmux$98_CMP": {
+          "hide_name": 1,
+          "bits": [ 363 ],
+          "attributes": {
+          }
+        },
+        "a_green": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:37.35-37.42"
+          }
+        },
+        "a_red": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:37.18-37.23"
+          }
+        },
+        "a_yellow": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:37.25-37.33"
+          }
+        },
+        "b_green": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:38.35-38.42"
+          }
+        },
+        "b_red": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:38.18-38.23"
+          }
+        },
+        "b_yellow": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:38.25-38.33"
+          }
+        },
+        "blink_on": {
+          "hide_name": 0,
+          "bits": [ 219 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:78.20-78.28"
+          }
+        },
+        "btn_press": {
+          "hide_name": 0,
+          "bits": [ 79 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:75.20-75.29"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:33.18-33.21"
+          }
+        },
+        "next_b": {
+          "hide_name": 0,
+          "bits": [ 222 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:77.20-77.26"
+          }
+        },
+        "ped_btn": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:35.18-35.25"
+          }
+        },
+        "ped_green": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:39.27-39.36"
+          }
+        },
+        "ped_red": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:39.18-39.25"
+          }
+        },
+        "ped_req": {
+          "hide_name": 0,
+          "bits": [ 209 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:76.20-76.27"
+          }
+        },
+        "phase_done": {
+          "hide_name": 0,
+          "bits": [ 212 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:72.20-72.30"
+          }
+        },
+        "rst_n": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:34.18-34.23"
+          }
+        },
+        "state": {
+          "hide_name": 0,
+          "bits": [ 32, 33, 34 ],
+          "attributes": {
+            "enum_type": "$enum0",
+            "enum_value_000": "\\S_A_GREEN",
+            "enum_value_001": "\\S_A_YELLOW",
+            "enum_value_010": "\\S_B_GREEN",
+            "enum_value_011": "\\S_B_YELLOW",
+            "enum_value_100": "\\S_ALL_RED",
+            "enum_value_101": "\\S_PED_WALK",
+            "enum_value_110": "\\S_PED_FLASH",
+            "src": "/work/src/traffic_light_core.sv:71.20-71.25",
+            "wiretype": "\\state_t"
+          }
+        },
+        "state_next": {
+          "hide_name": 0,
+          "bits": [ 28, 29, 30 ],
+          "attributes": {
+            "enum_type": "$enum0",
+            "enum_value_000": "\\S_A_GREEN",
+            "enum_value_001": "\\S_A_YELLOW",
+            "enum_value_010": "\\S_B_GREEN",
+            "enum_value_011": "\\S_B_YELLOW",
+            "enum_value_100": "\\S_ALL_RED",
+            "enum_value_101": "\\S_PED_WALK",
+            "enum_value_110": "\\S_PED_FLASH",
+            "src": "/work/src/traffic_light_core.sv:71.27-71.37",
+            "wiretype": "\\state_t"
+          }
+        },
+        "tick": {
+          "hide_name": 0,
+          "bits": [ 180 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:74.20-74.24"
+          }
+        },
+        "timer": {
+          "hide_name": 0,
+          "bits": [ 13, 14, 15, 16 ],
+          "attributes": {
+            "src": "/work/src/traffic_light_core.sv:73.20-73.25"
+          }
+        },
+        "u_btn.cnt": {
+          "hide_name": 0,
+          "bits": [ 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56 ],
+          "attributes": {
+            "hdlname": "u_btn cnt",
+            "src": "/work/src/tl_debounce.sv:26.20-26.23"
+          }
+        },
+        "u_btn.stable": {
+          "hide_name": 0,
+          "bits": [ 77 ],
+          "attributes": {
+            "hdlname": "u_btn stable",
+            "src": "/work/src/tl_debounce.sv:24.20-24.26"
+          }
+        },
+        "u_btn.stable_q": {
+          "hide_name": 0,
+          "bits": [ 83 ],
+          "attributes": {
+            "hdlname": "u_btn stable_q",
+            "src": "/work/src/tl_debounce.sv:25.20-25.28"
+          }
+        },
+        "u_btn.sync1": {
+          "hide_name": 0,
+          "bits": [ 105 ],
+          "attributes": {
+            "hdlname": "u_btn sync1",
+            "src": "/work/src/tl_debounce.sv:23.20-23.25"
+          }
+        },
+        "u_btn.sync2": {
+          "hide_name": 0,
+          "bits": [ 80 ],
+          "attributes": {
+            "hdlname": "u_btn sync2",
+            "src": "/work/src/tl_debounce.sv:23.27-23.32"
+          }
+        },
+        "u_tick.cnt": {
+          "hide_name": 0,
+          "bits": [ 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152 ],
+          "attributes": {
+            "hdlname": "u_tick cnt",
+            "src": "/work/src/tl_tick_gen.sv:20.20-20.23"
+          }
+        }
+      }
+    }
+  }
+}

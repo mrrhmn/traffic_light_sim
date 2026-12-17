@@ -10,6 +10,8 @@ Simulasi pengendali lampu lalu lintas 2 arah (Jalan A dan Jalan B) dengan tombol
 
 `run_modelsim.do` adalah skrip kompilasi, simulasi, dan waveform.
 
+`librelane/` berisi implementasi ASIC (RTL → GDS) dengan LibreLane + PDK sky130, hasil layout GDS (`traffic_light_core` dan subsistem `tl_debounce`), serta skrip dan panduan membuka layout di KLayout. Lihat [librelane/README.md](librelane/README.md).
+
 ## Cara menjalankan
 
 Opsional, untuk membuat ulang vektor uji: `python tb/golden_model.py`
